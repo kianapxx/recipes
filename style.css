@@ -1,0 +1,298 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f7f2e9;
+    color: #40382f;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    margin-top: 0;
+    font-size: 28px;
+}
+
+h2 {
+    font-size: 20px;
+}
+
+a {
+    color: #795b3f;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+nav a {
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.topbar {
+    background: #e8dcc9;
+    padding: 18px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.brand {
+    color: #40382f;
+    font-size: 24px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.hello,
+.muted,
+small {
+    color: #827565;
+}
+
+.container {
+    width: min(1050px, 92%);
+    margin: 32px auto;
+    min-height: 70vh;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #8d806f;
+    background: #eee5d8;
+}
+
+button,
+.button {
+    display: inline-block;
+    border: 0;
+    border-radius: 6px;
+    background: #987653;
+    color: white;
+    padding: 10px 15px;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+button:hover,
+.button:hover {
+    background: #795b3f;
+    text-decoration: none;
+}
+
+.secondary {
+    background: #d9c9b3;
+    color: #40382f;
+}
+
+.danger {
+    background: #a45f52;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 11px;
+    border: 1px solid #d5c7b5;
+    border-radius: 6px;
+    background: #fffdf9;
+    color: #40382f;
+    font: inherit;
+}
+
+label {
+    display: block;
+    margin: 13px 0 6px;
+}
+
+.search-form,
+.add-item {
+    display: flex;
+    gap: 10px;
+    margin: 20px 0 25px;
+}
+
+.search-form input {
+    flex: 2;
+}
+
+.search-form select {
+    flex: 1;
+}
+
+.search-form button,
+.search-form .button,
+.add-item button {
+    white-space: nowrap;
+}
+
+
+.recipe-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 18px;
+}
+
+.recipe-card,
+.recipe-detail,
+.form-box,
+.empty {
+    background: #fffdf9;
+    border: 1px solid #e7ddcf;
+    border-radius: 9px;
+    padding: 22px;
+}
+
+.recipe-card {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.recipe-card h2 {
+    margin: 0;
+}
+
+.recipe-card h2 a {
+    color: #40382f;
+    text-decoration: none;
+}
+
+.recipe-card p {
+    line-height: 1.5;
+    flex: 1;
+}
+
+.category {
+    display: inline-block;
+    width: fit-content;
+    background: #eee3d3;
+    color: #795b3f;
+    border-radius: 20px;
+    padding: 5px 10px;
+    font-size: 13px;
+}
+
+.form-box {
+    width: min(500px, 100%);
+    margin: 30px auto;
+}
+
+.form-box.wide {
+    width: min(700px, 100%);
+}
+
+.form-box form button {
+    margin-top: 18px;
+}
+
+.form-box p {
+    margin-bottom: 0;
+}
+
+.error {
+    color: #a33e32;
+    background: #f8e8e4;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+
+.recipe-detail {
+    line-height: 1.65;
+}
+
+.recipe-detail h1 {
+    margin: 12px 0 4px;
+}
+
+.recipe-detail li {
+    margin: 7px 0;
+}
+
+.instructions {
+    white-space: normal;
+}
+
+.inline-form {
+    display: inline-block;
+    margin-left: 8px;
+}
+
+
+.shopping-list {
+    background: #fffdf9;
+    border-radius: 8px;
+    border: 1px solid #e7ddcf;
+    padding: 8px 18px;
+}
+
+.shopping-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee6dc;
+}
+
+.shopping-item:last-child {
+    border-bottom: 0;
+}
+
+.shopping-item span {
+    flex: 1;
+}
+
+.shopping-item form {
+    margin: 0;
+}
+
+.shopping-item .check {
+    background: transparent;
+    color: #795b3f;
+    font-size: 20px;
+    padding: 2px 6px;
+}
+
+.shopping-item.bought span {
+    text-decoration: line-through;
+    color: #9c9489;
+}
+
+.delete-link {
+    background: transparent;
+    color: #987653;
+    padding: 5px;
+}
+
+.clear-form {
+    margin-top: 15px;
+}
+
+@media (max-width: 650px) {
+    .search-form,
+    .add-item {
+        flex-direction: column;
+    }
+
+    .topbar {
+        align-items: flex-start;
+    }
+}
